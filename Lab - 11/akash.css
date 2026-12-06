@@ -1,0 +1,19 @@
+.box{
+    width: 150px;
+    height: 150px;
+    font-size: 8em;
+    text-align: center;
+    border-radius: 15px;
+}
+#box1{
+    background-color: hsl(0, 71%, 38%);
+}
+#box2{
+    background-color: rgb(66, 165, 165);
+}
+#box3{
+    background-color: hsl(96, 98%, 63%);
+}
+#box4{
+    background-color: hsl(180, 56%, 25%);
+}
